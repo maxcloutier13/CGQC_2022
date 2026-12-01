@@ -203,7 +203,7 @@ class cgqc_box_mk1_mortar_mk6 : Box_NATO_WpsSpecial_F
 {
     scope = 2;
     author = "silent1";
-    _generalMacro = "cgqc_box_mk1_mortar_auto";
+    _generalMacro = "cgqc_box_mk1_mortar_mk6";
     displayName = "CGQC Mk6 CSW (4KM)";
     ace_cargo_size = 1;  // Cargo space the object takes
     ace_cargo_canLoad = 1;

@@ -6,8 +6,11 @@
 // otherwise the engine logs "Updating base class" and the RHS heli breaks. The declarations below
 // mirror rhsusf_c_a2port_air / rhsgref_c_air exactly (checked against the RHS source on P:).
 
+// Every RHS class in a chain is declared with its real parent (empty body = no change at runtime),
+// so the binarizer (rapify) can resolve "class X : X" through the chain at pack time.
+
 // --- RHS declarations ------------------------------------------------------------------------------
-class RHS_UH60_Base;
+class RHS_UH60_Base : Heli_Transport_01_base_F {};
 class RHS_UH60M_base : RHS_UH60_Base
 {
     class Sounds : Sounds
@@ -23,7 +26,7 @@ class RHS_UH60M_base : RHS_UH60_Base
         };
     };
 };
-class RHS_UH60M_US_base;
+class RHS_UH60M_US_base : RHS_UH60M_base {};
 class RHS_UH60M : RHS_UH60M_US_base
 {
     class Turrets : Turrets
@@ -50,7 +53,7 @@ class rhs_uh1h_base : Helicopter_Base_H
         };
     };
 };
-class rhs_uh1h_hidf;
+class rhs_uh1h_hidf : rhs_uh1h_base {};
 
 class RHS_CH_47F_base : Heli_Transport_02_base_F
 {
@@ -61,9 +64,14 @@ class RHS_CH_47F_base : Heli_Transport_02_base_F
         class RotorHighOut;
     };
 };
-class RHS_CH_47F_10;
+class RHS_CH_47F : RHS_CH_47F_base {};
+class RHS_CH_47F_10 : RHS_CH_47F {};
 
-class RHS_AH64_base;
+class RHS_AH64_base : Heli_Attack_01_base_F
+{
+    class PilotCamera;
+    class Components;
+};
 class RHS_AH64D : RHS_AH64_base
 {
     class Turrets : Turrets

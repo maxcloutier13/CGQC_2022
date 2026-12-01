@@ -150,7 +150,7 @@ class cgqc_heli_AH64_base : Heli_Attack_01_base_F
         pilotOpticsShowCursor = 1;
         controllable = 1;
     };
-    faction = "cgqcc";
+    faction = "cgqc";
     vehicleClass = "rhs_vehclass_helicopter";
     crew = "CGQC_units_mk2_crew_heli_ai";
     author = "silent1";

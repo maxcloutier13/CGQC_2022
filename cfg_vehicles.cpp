@@ -150,9 +150,6 @@ class Heli_Attack_01_base_F : Helicopter_Base_F
 class UAV_01_base_F : Helicopter_Base_F // Darter
 {
     fuelCapacity = 400;
-    class Turrets{
-        class MainTurret;
-    };
 };
 class UAV_06_base_F : Helicopter_Base_F // Pelican
 {
@@ -193,11 +190,7 @@ class B_SDV_01_F;
 class B_T_Boat_Transport_01_F;
 
 // Helicopters definitions
-//#include "vehicles\cfg_littlebird.cpp"
-#include "vehicles\cfg_huey.cpp"
-#include "vehicles\cfg_blackhawk.cpp"
-#include "vehicles\cfg_chinook.cpp"
-#include "vehicles\cfg_apache.cpp"
+#include "vehicles\cfg_helis.cpp"
 // Planes
 class cgqc_plane_a10 : B_Plane_CAS_01_dynamicLoadout_F
 {
@@ -217,7 +210,7 @@ class cgqc_plane_c130 : RHS_C130J
     crew = "CGQC_units_mk2_Pilot_Jet_ai";
     typicalCargo[] = {"CGQC_units_mk1_4_Pilot_jet","CGQC_units_mk1_4_Pilot_jet"};
     model = "\rhsusf\addons\rhsusf_a2port_air\C130J\c130j.p3d";
-    #include "\cgqc_2022\vehicles\cgqc_heli_heavy.sqf"
+    #include "\cgqc_2022\vehicles\cgqc_heli_heavy.hpp"
     hiddenSelections[] = {"camo1","camo2"};
     hiddenSelectionsTextures[] = {
         "\cgqc_2022\vehicles\cgqc_plane_c130_body.paa",
@@ -403,10 +396,6 @@ class cgqc_vic_quad_ext : NDS_6x6_ATV_MIL_LR
             intercom[] = {};
         };
     };
-    class EventHandlers
-    {
-         init = "[_this select 0, 'car'] call CGQC_fnc_addSpares";
-    };
     #include "vehicles\cgqc_vic_loadout_quadExt.cpp"
 };
 class cgqc_vic_quad_ext_mortarmk6 : cgqc_vic_quad_ext
@@ -464,10 +453,6 @@ class cgqc_vic_jeep : C_Offroad_02_unarmed_F {
     displayName = "Jeep (1+3)";
     crew = "CGQC_units_mk2_Rifleman_ai";
     #include "vehicles\cgqc_vic_loadout_medium.cpp"
-    class EventHandlers
-    {
-         init = "[_this select 0, 'car'] call CGQC_fnc_addSpares";
-    };
 };
 class cgqc_vic_jeep_cov : cgqc_vic_jeep {
     scope = 1;

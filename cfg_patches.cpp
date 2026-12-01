@@ -1,3 +1,4 @@
+#include "script_version.hpp"
 class CfgPatches
 {
 	class CGQC_2022
@@ -5,12 +6,28 @@ class CfgPatches
 		// Meta information for editor
 		name = "CGQC 2022";
 		author = "silent1";
+		versionStr = CGQC_QUOTE(CGQC_VERSION_STR); // from script_version.hpp
 		url = "Insert Github";
 		// Minimum compatible version. When the game's version is lower, pop-up warning will appear when launching the game. Note: was disabled on purpose some time late into Arma 2: OA.
 		requiredVersion = 1.60;
 		// Required addons, used for setting load order.
 		// When any of the addons is missing, pop-up warning will appear when launching the game.
-		requiredAddons[] = {"CGQC"};
+		// Every addon whose classes we inherit from or modify must load first (CfgPatches names, not folder names).
+		// Not listed (CfgPatches name not verified): rhssaf (rhssaf_kitbag_digital), ej_suv.
+		requiredAddons[] = {
+			"CGQC",
+			"A3_Data_F_Decade_Loadorder", // all vanilla + DLC content
+			"rhsusf_main",
+			"rhsusf_c_weapons", // optics changes (cfg_optics_mod)
+			"RHS_US_A2_AirImport", // UH-60M, CH-47F, AH-64D (cfg_helis)
+			"rhsgref_main_loadorder",
+			"Tier1_Weapons_cfg",
+			"mas_can_lite_common",
+			"mas_can_lite_items",
+			"mas_can_lite_weapons",
+			"NDS_6x6_ATV",
+			"Mk12"
+		};
 		// List of objects (CfgVehicles classes) contained in the addon. Important also for Zeus content (units and groups) unlocking.
 		units[] = {
 			"cgqc_box_mk1_rolebox",
@@ -21,19 +38,17 @@ class CfgPatches
 			"cgqc_box_mk1_plus_plus_green",
 			"cgqc_box_original",
 			"cgqc_box_original_green",
-			"cgqc_box_mk1_supplies",
 			"cgqc_box_mk1_mortar",
 			"cgqc_box_mk1_mortar_mk6",
 			"cgqc_box_mk1_arsenal",
-			"cgqc_box_mk2_arsenal_old",
 			"cgqc_box_mk2_parachute",
 			"cgqc_box_mk2_diving",
-			"cgqc_box_mk2_stash",
 			"CGQC_units_mk1_0_HQ_pack",
 			"CGQC_units_mk1_0_TeamLeader_Carbine_pack",
 			"CGQC_units_mk1_0_TeamLeader_CQB_pack",
 			"CGQC_units_mk1_1_Rifleman_Carbine_pack",
 			"CGQC_units_mk1_1_Rifleman_CQB_pack",
+			"CGQC_units_mk1_1_Grenadier_pack",
 			"CGQC_units_mk1_1_Medic_pack",
 			"CGQC_units_mk1_1_Engineer_pack",
 			"CGQC_units_mk1_2_LMG_pack",
@@ -133,7 +148,71 @@ class CfgPatches
 			"cgqc_vic_hmmw_armored",
 			"cgqc_vic_mrap_hmg",
 			"cgqc_projector",
-			"cgqc_vic_quad_ext_mortarmk6"};
+			"cgqc_vic_quad_ext_mortarmk6",
+			"CGQC_units_mk1_0_SL",
+			"CGQC_units_mk1_0_XO",
+			"CGQC_units_mk1_2_repair",
+			"CGQC_units_mk1_2_lifesaver",
+			"CGQC_units_mk1_2_autorifleman",
+			"CGQC_units_mk1_2_LWMMG",
+			"CGQC_units_mk1_1_Saboteur",
+			"CGQC_units_mk1_1_Demolition",
+			"CGQC_units_mk1_1_K9",
+			"CGQC_units_mk1_2_mortar_portable",
+			"CGQC_units_mk1_2_mk6_tube",
+			"CGQC_units_mk1_2_mk6_plate",
+			"CGQC_units_PMC_rifleman",
+			"CGQC_units_PMC_lifesaver",
+			"CGQC_units_PMC_0_SquadLeader",
+			"CGQC_units_PMC_0_TeamLeader",
+			"CGQC_units_PMC_0_Grenadier",
+			"CGQC_units_PMC_0_AutoRifleman",
+			"CGQC_units_PMC_0_HeavyMachinegunner",
+			"CGQC_units_PMC_0_AntiTankRifleman",
+			"CGQC_units_PMC_0_Engineer",
+			"CGQC_units_PMC_0_eod",
+			"CGQC_units_PMC_0_Medic",
+			"CGQC_units_PMC_0_DroneOperator",
+			"CGQC_units_PMC_0_Marksman1",
+			"CGQC_units_PMC_0_Marksman2",
+			"CGQC_units_PMC_0_CrewCommander",
+			"CGQC_units_PMC_0_CrewMember",
+			"CGQC_units_PMC_0_GameMaster",
+			"cgqc_heli_AH64D_dickforce",
+			"cgqc_plane_c130",
+			"cgqc_vic_brdm",
+			"cgqc_vic_tank_armata",
+			"cgqc_vic_mrap_M1240TA",
+			"cgqc_vic_mrap_M1240WA",
+			"cgqc_vic_mrap_M1240TAF",
+			"cgqc_vic_mrap_M1240WAF",
+			"cgqc_vic_mrap_M1240TU",
+			"cgqc_vic_mrap_M1240WU",
+			"cgqc_vic_mrap_CAT1A2TAF",
+			"cgqc_vic_mrap_CAT1A2WAF",
+			"cgqc_vic_mrap_CAT1A2TU",
+			"cgqc_vic_mrap_CAT1A2WU",
+			"cgqc_vic_mrap_M1232TAF",
+			"cgqc_vic_mrap_M1232WAF",
+			"cgqc_vic_mrap_M1232TU",
+			"cgqc_vic_mrap_M1232WU",
+			"cgqc_vic_mrap_m1230TAF",
+			"cgqc_vic_mrap_m1230WAF",
+			"cgqc_vic_m1117",
+			"cgqc_vic_sub",
+			"cgqc_vic_boat",
+			"cgqc_vic_warrior",
+			"cgqc_vic_namer",
+			"cgqc_vic_odyniec",
+			"cgqc_vic_gorgon",
+			"cgqc_vic_roikat",
+			"cgqc_vic_nemmera",
+			"cgqc_vic_wiezelm120",
+			"cgqc_vic_wiezelatgm",
+			"cgqc_vic_roikat2",
+			"cgqc_vic_stryker3",
+			"cgqc_vic_stryker"
+		};
 		weapons[] = {
 			"cgqc_helmet_mk1",
 			"cgqc_helmet_mk1_medic",
@@ -196,7 +275,6 @@ class CfgPatches
 			"cgqc_vest_mk1_white_rf",
 			"cgqc_vest_mk1_white_ar",
 			"cgqc_vest_mk1_driver",
-			"cgqc_vest_mk1_driver",
 			"cgqc_vest_mk1_diver",
 			"cgqc_vest_kidnapping",
 			"cgqc_gun_glock19_wood",
@@ -227,10 +305,6 @@ class CfgPatches
 			"cgqc_gun_mk1_m200_sand",
 			"cgqc_gun_mk1_engineer_m4a1",
 			"cgqc_gun_mk1_medic_m4a1",
-			"cgqc_gun_mk1_MAAWS",
-			"cgqc_gun_mk1_MAAWS_laforest",
-			"cgqc_gun_mk1_MAAWS_cadpat",
-			"cgqc_gun_mk1_MAAWS_woodland",
 			"cgqc_gun_mk1_mp7",
 			"cgqc_gun_mk1_mk18_gl",
 			"cgqc_gun_mk1_AT_m4a1",
@@ -239,6 +313,20 @@ class CfgPatches
 			"cgqc_gun_mk1_p90_khaki",
 			"cgqc_gun_mk1_hk417_tremblay",
 			"cgqc_gun_mk1_hk417_canpat",
-			"cgqc_gun_mk1_hk417_wood"};
+			"cgqc_gun_mk1_hk417_wood",
+			"cgqc_gun_pmct_ak12",
+			"cgqc_gun_pmct_ak12gl",
+			"cgqc_gun_pmct_aku12",
+			"cgqc_gun_pmct_rpk12",
+			"cgqc_gun_pmct_ak12trig",
+			"cgqc_gun_pmct_ak12gltrig",
+			"cgqc_gun_pmct_ak12gltrig1",
+			"cgqc_gun_pmct_aku12trig",
+			"cgqc_gun_pmct_rpk12trig",
+			"cgqc_gun_pmct_mg3",
+			"cgqc_gun_pmct_svd",
+			"cgqc_gun_pmct_AWM",
+			"cgqc_gun_pmct_aku12_zeus"
+		};
 	};
 };

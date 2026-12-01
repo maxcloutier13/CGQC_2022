@@ -10,6 +10,8 @@ class B_RadioBag_01_tropic_F;
 class B_RadioBag_01_eaf_F;
 class B_RadioBag_01_wdl_F;
 class B_RadioBag_01_oucamo_F;
+class B_RadioBag_01_hex_F;
+class B_RadioBag_01_mtp_F;
 class B_Parachute;
 class NATO_Box_Base;
 class Box_NATO_Equip_F;
@@ -39,10 +41,6 @@ class cgqc_box_mk1_rolebox : Box_NATO_Equip_F
     editorPreview = "\A3\EditorPreviews_F_Exp\Data\CfgVehicles\Box_NATO_Equip_F.jpg";
     ace_cargo_canLoad = 0;  // Enables the object to be loaded (1-yes, 0-no)
     ace_cargo_noRename = 1;
-    class EventHandlers
-    {
-       // init = "_this execVM '\CGQC_2022\loadouts\cgqc_box_mk1.sqf'";
-    };
     class SimpleObject
     {
         eden = 1;
@@ -81,10 +79,6 @@ class cgqc_box_mk1_plus : cgqc_box_mk1_rolebox
     hiddenSelectionsTextures[] = {"\CGQC_2022\containers\cgqc_box_mk1_rolebox_texture.paa",
                                   "\CGQC_2022\containers\cgqc_box_mk1_plus_label.paa"};
     editorPreview = "\A3\EditorPreviews_F_Exp\Data\CfgVehicles\Box_NATO_Equip_F.jpg";
-    class EventHandlers
-    {
-        //init = "_this execVM '\CGQC_2022\loadouts\cgqc_box_mk1_plus.sqf'";
-    };
 };
 class cgqc_box_mk1_plus_green : cgqc_box_mk1_plus
 {
@@ -105,10 +99,6 @@ class cgqc_box_mk1_plus_plus : cgqc_box_mk1_rolebox
     hiddenSelectionsTextures[] = {"\CGQC_2022\containers\cgqc_box_mk1_rolebox_texture.paa",
                                   "\CGQC_2022\containers\cgqc_box_mk1_plus_plus_label.paa"};
     editorPreview = "\A3\EditorPreviews_F_Exp\Data\CfgVehicles\Box_NATO_Equip_F.jpg";
-    class EventHandlers
-    {
-        //init = "_this execVM '\CGQC_2022\loadouts\cgqc_box_mk1_plus_plus.sqf'";
-    };
 };
 class cgqc_box_mk1_plus_plus_green : cgqc_box_mk1_plus_plus
 {
@@ -129,10 +119,6 @@ class cgqc_box_mk1_loadouts : cgqc_box_mk1_rolebox
     hiddenSelectionsTextures[] = {"\CGQC_2022\containers\cgqc_box_mk1_rolebox_texture.paa",
                                   "\CGQC_2022\containers\cgqc_box_mk1_loadouts.paa"};
     editorPreview = "\A3\EditorPreviews_F_Exp\Data\CfgVehicles\Box_NATO_Equip_F.jpg";
-    class EventHandlers
-    {
-        //init = "_this execVM '\CGQC_2022\loadouts\cgqc_box_mk1_loadouts.sqf'";
-    };
 };
 class cgqc_box_mk1_loadouts_green : cgqc_box_mk1_loadouts
 {
@@ -153,10 +139,6 @@ class cgqc_box_original : B_supplyCrate_F
     editorPreview = "\A3\EditorPreviews_F_Orange\Data\CfgVehicles\C_IDAP_supplyCrate_F.jpg";
     ace_cargo_canLoad = 0;  // Enables the object to be loaded (1-yes, 0-no)
     ace_cargo_noRename = 1;
-    class EventHandlers
-    {
-        init = "_this execVM '\CGQC_2022\loadouts\cgqc_box_original.sqf'";
-    };
     class SimpleObject
     {
         eden = 1;
@@ -197,10 +179,6 @@ class cgqc_box_mk1_arsenal : B_supplyCrate_F
     editorPreview = "\A3\EditorPreviews_F_Orange\Data\CfgVehicles\C_IDAP_supplyCrate_F.jpg";
     ace_cargo_canLoad = 0;  // Enables the object to be loaded (1-yes, 0-no)
     ace_cargo_noRename = 1;
-    class EventHandlers
-    {
-       // init = "_this execVM '\CGQC_2022\loadouts\cgqc_box_mk1_plus_plus.sqf'";
-    };
     class TransportMagazines{};
     class TransportWeapons{};
     class TransportItems{};
@@ -221,13 +199,13 @@ class cgqc_box_mk1_mortar : Box_NATO_WpsSpecial_F
         "\CGQC_2022\containers\cgqc_box_mortar_label.paa",
         "\CGQC\containers\cgqc_box_mk1_ammobox.paa"
     };
-    #include "loadouts\cgqc_box_mortar.sqf"
+    #include "loadouts\cgqc_box_mortar.hpp"
 };
 class cgqc_box_mk1_mortar_mk6 : Box_NATO_WpsSpecial_F
 {
     scope = 2;
     author = "silent1";
-    _generalMacro = "cgqc_box_mk1_mortar_auto";
+    _generalMacro = "cgqc_box_mk1_mortar_mk6";
     displayName = "CGQC Mk6 CSW (4KM)";
     ace_cargo_size = 1;  // Cargo space the object takes
     ace_cargo_canLoad = 1;
@@ -235,7 +213,7 @@ class cgqc_box_mk1_mortar_mk6 : Box_NATO_WpsSpecial_F
         "\CGQC_2022\containers\cgqc_box_mortar_label.paa",
         "\CGQC\containers\cgqc_box_mk1_ammobox.paa"
     };
-    #include "loadouts\cgqc_box_mortar_mk6.sqf"
+    #include "loadouts\cgqc_box_mortar_mk6.hpp"
 };
 // Assault packs --------------------------------------------------------------------------------------
 class cgqc_pack_mk1_assault : B_AssaultPack_rgr // Base
@@ -336,7 +314,7 @@ class cgqc_pack_mk1_kitbag_white : B_Kitbag_rgr // Winter
     hiddenSelectionsTextures[] = {"\cgqc_2022\containers\cgqc_kitbag_white.paa"};
 };
 // Radio Backpacks --------------------------------------------------------------------------------------
-class cgqc_pack_mk1_Radiobag: B_RadioBag_01_eaf_F // Base
+class cgqc_pack_mk1_radiobag: B_RadioBag_01_eaf_F // Base
 {
     scope = 2;
     author = "silent1";
@@ -345,7 +323,7 @@ class cgqc_pack_mk1_Radiobag: B_RadioBag_01_eaf_F // Base
     mass = 50;
     displayName = "CGQC Radiobag Vert";
 };
-class cgqc_pack_mk1_radiobag_desert : B_RadioBag_01_eaf_F // Desert
+class cgqc_pack_mk1_radiobag_desert : B_RadioBag_01_hex_F // Desert
 {
     scope = 2;
     author = "silent1";
@@ -354,7 +332,7 @@ class cgqc_pack_mk1_radiobag_desert : B_RadioBag_01_eaf_F // Desert
     mass = 50;
     displayName = "CGQC Radiobag Desert";
 };
-class cgqc_pack_mk1_radiobag_mcam : B_RadioBag_01_wdl_F // Multicam
+class cgqc_pack_mk1_radiobag_mcam : B_RadioBag_01_mtp_F // Multicam
 {
     scope = 2;
     author = "silent1";
@@ -1030,6 +1008,33 @@ class CGQC_units_mk1_1_Rifleman_Carbine_pack : cgqc_pack_mk1_kitbag
     };
     class TransportWeapons
     {
+    };
+};
+// Grenadier: rifleman kit + the team leaders' 40mm load
+class CGQC_units_mk1_1_Grenadier_pack : CGQC_units_mk1_1_Rifleman_Carbine_pack
+{
+    class TransportMagazines : TransportMagazines
+    {
+        class _xx_1Rnd_HE_Grenade_shell
+        {
+            count = 10;
+            magazine = "1Rnd_HE_Grenade_shell";
+        };
+        class _xx_UGL_FlareRed_F
+        {
+            count = 3;
+            magazine = "UGL_FlareRed_F";
+        };
+        class _xx_1Rnd_SmokeBlue_Grenade_shell
+        {
+            count = 3;
+            magazine = "1Rnd_SmokeBlue_Grenade_shell";
+        };
+        class _xx_1Rnd_Smoke_Grenade_shell
+        {
+            count = 3;
+            magazine = "1Rnd_Smoke_Grenade_shell";
+        };
     };
 };
 class CGQC_units_mk1_1_Rifleman_CQB_pack : cgqc_pack_mk1_kitbag
@@ -1947,10 +1952,6 @@ class cgqc_box_mk2_parachute : Box_NATO_Equip_F
             count = 30;
         };
     };
-    class EventHandlers
-    {
-        init = "[_this, 'para'] call CGQC_fnc_loadMk3Menu";
-    };
 };
 // Diving stuff
 class cgqc_box_mk2_diving : Box_NATO_Equip_F
@@ -1996,9 +1997,5 @@ class cgqc_box_mk2_diving : Box_NATO_Equip_F
             count = 30;
             name = "cgqc_goggles_mk1_diver";
         };
-    };
-    class EventHandlers
-    {
-        init = "[_this, 'dive'] call CGQC_fnc_loadMk3Menu";
     };
 };

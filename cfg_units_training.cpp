@@ -13,16 +13,13 @@ class cgqc_soldat_moderne : CGQC_Soldat_Base
 	weapons[] = {"cgqc_item_rangefinder", "cgqc_gun_glock19_wood", "Put", "Throw"};
 	respawnWeapons[] = {"cgqc_item_rangefinder", "cgqc_gun_glock19_wood", "Put", "Throw"};
 	items[] = {"ACRE_PRC343", "ACRE_PRC152", "ItemAndroid", "ACE_microDAGR", "ACE_EarPlugs", "ACE_CableTie", "ACE_CableTie", "ACE_RangeCard", "cgqc_items_ifak" };
-	respawnItems[] = {"ACRE_PRC343", "ACRE_PRC152", "ItemAndroid", "ACE_microDAGR", "ACE_CableTie", "ACE_CableTie", "ACE_RangeCard", "cgqc_items_ifak" };
+	respawnItems[] = {"ACRE_PRC343", "ACRE_PRC152", "ItemAndroid", "ACE_microDAGR", "ACE_EarPlugs", "ACE_CableTie", "ACE_CableTie", "ACE_RangeCard", "cgqc_items_ifak" };
 	magazines[] = {"Tier1_15Rnd_9x19_JHP", "Tier1_15Rnd_9x19_JHP", "Tier1_15Rnd_9x19_JHP"};
 	respawnMagazines[] = {"Tier1_15Rnd_9x19_JHP", "Tier1_15Rnd_9x19_JHP", "Tier1_15Rnd_9x19_JHP"};
 	linkedItems[] = {"ItemMap", "ItemCompass", "ItemWatch", "ItemGPS", "cgqc_item_rangefinder", "cgqc_cap_green", "cgqc_vest_mk1_belt", "None"};
 	respawnLinkedItems[] = {"ItemMap", "ItemCompass", "ItemWatch", "ItemGPS", "cgqc_item_rangefinder", "cgqc_cap_green", "cgqc_vest_mk1_belt", "None"};
 	backpack = "cgqc_pack_mk1_magic";
 	editorPreview = "\CGQC_2022\pics\cgqc_soldat_moderne.jpg";
-	class EventHandlers {
-        //init = "[] spawn CGQC_fnc_initTraining";
-    };
 
 };
 class cgqc_officer_1_moderne : cgqc_soldat_moderne

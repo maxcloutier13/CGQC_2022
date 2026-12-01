@@ -10,7 +10,20 @@ class CfgPatches
 		requiredVersion = 1.60;
 		// Required addons, used for setting load order.
 		// When any of the addons is missing, pop-up warning will appear when launching the game.
-		requiredAddons[] = {"CGQC"};
+		// Every addon whose classes we inherit from or modify must load first (CfgPatches names, not folder names).
+		// Not listed (CfgPatches name not verified): rhssaf (rhssaf_kitbag_digital), ej_suv.
+		requiredAddons[] = {
+			"CGQC",
+			"A3_Data_F_Decade_Loadorder", // all vanilla + DLC content
+			"rhsusf_main",
+			"rhsgref_main_loadorder",
+			"Tier1_Weapons_cfg",
+			"mas_can_lite_common",
+			"mas_can_lite_items",
+			"mas_can_lite_weapons",
+			"NDS_6x6_ATV",
+			"Mk12"
+		};
 		// List of objects (CfgVehicles classes) contained in the addon. Important also for Zeus content (units and groups) unlocking.
 		units[] = {
 			"cgqc_box_mk1_rolebox",

@@ -403,10 +403,6 @@ class cgqc_vic_quad_ext : NDS_6x6_ATV_MIL_LR
             intercom[] = {};
         };
     };
-    class EventHandlers
-    {
-         init = "[_this select 0, 'car'] call CGQC_fnc_addSpares";
-    };
     #include "vehicles\cgqc_vic_loadout_quadExt.cpp"
 };
 class cgqc_vic_quad_ext_mortarmk6 : cgqc_vic_quad_ext
@@ -464,10 +460,6 @@ class cgqc_vic_jeep : C_Offroad_02_unarmed_F {
     displayName = "Jeep (1+3)";
     crew = "CGQC_units_mk2_Rifleman_ai";
     #include "vehicles\cgqc_vic_loadout_medium.cpp"
-    class EventHandlers
-    {
-         init = "[_this select 0, 'car'] call CGQC_fnc_addSpares";
-    };
 };
 class cgqc_vic_jeep_cov : cgqc_vic_jeep {
     scope = 1;

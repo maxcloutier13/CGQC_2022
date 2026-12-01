@@ -39,10 +39,6 @@ class cgqc_box_mk1_rolebox : Box_NATO_Equip_F
     editorPreview = "\A3\EditorPreviews_F_Exp\Data\CfgVehicles\Box_NATO_Equip_F.jpg";
     ace_cargo_canLoad = 0;  // Enables the object to be loaded (1-yes, 0-no)
     ace_cargo_noRename = 1;
-    class EventHandlers
-    {
-       // init = "_this execVM '\CGQC_2022\loadouts\cgqc_box_mk1.sqf'";
-    };
     class SimpleObject
     {
         eden = 1;
@@ -81,10 +77,6 @@ class cgqc_box_mk1_plus : cgqc_box_mk1_rolebox
     hiddenSelectionsTextures[] = {"\CGQC_2022\containers\cgqc_box_mk1_rolebox_texture.paa",
                                   "\CGQC_2022\containers\cgqc_box_mk1_plus_label.paa"};
     editorPreview = "\A3\EditorPreviews_F_Exp\Data\CfgVehicles\Box_NATO_Equip_F.jpg";
-    class EventHandlers
-    {
-        //init = "_this execVM '\CGQC_2022\loadouts\cgqc_box_mk1_plus.sqf'";
-    };
 };
 class cgqc_box_mk1_plus_green : cgqc_box_mk1_plus
 {
@@ -105,10 +97,6 @@ class cgqc_box_mk1_plus_plus : cgqc_box_mk1_rolebox
     hiddenSelectionsTextures[] = {"\CGQC_2022\containers\cgqc_box_mk1_rolebox_texture.paa",
                                   "\CGQC_2022\containers\cgqc_box_mk1_plus_plus_label.paa"};
     editorPreview = "\A3\EditorPreviews_F_Exp\Data\CfgVehicles\Box_NATO_Equip_F.jpg";
-    class EventHandlers
-    {
-        //init = "_this execVM '\CGQC_2022\loadouts\cgqc_box_mk1_plus_plus.sqf'";
-    };
 };
 class cgqc_box_mk1_plus_plus_green : cgqc_box_mk1_plus_plus
 {
@@ -129,10 +117,6 @@ class cgqc_box_mk1_loadouts : cgqc_box_mk1_rolebox
     hiddenSelectionsTextures[] = {"\CGQC_2022\containers\cgqc_box_mk1_rolebox_texture.paa",
                                   "\CGQC_2022\containers\cgqc_box_mk1_loadouts.paa"};
     editorPreview = "\A3\EditorPreviews_F_Exp\Data\CfgVehicles\Box_NATO_Equip_F.jpg";
-    class EventHandlers
-    {
-        //init = "_this execVM '\CGQC_2022\loadouts\cgqc_box_mk1_loadouts.sqf'";
-    };
 };
 class cgqc_box_mk1_loadouts_green : cgqc_box_mk1_loadouts
 {
@@ -153,10 +137,6 @@ class cgqc_box_original : B_supplyCrate_F
     editorPreview = "\A3\EditorPreviews_F_Orange\Data\CfgVehicles\C_IDAP_supplyCrate_F.jpg";
     ace_cargo_canLoad = 0;  // Enables the object to be loaded (1-yes, 0-no)
     ace_cargo_noRename = 1;
-    class EventHandlers
-    {
-        init = "_this execVM '\CGQC_2022\loadouts\cgqc_box_original.sqf'";
-    };
     class SimpleObject
     {
         eden = 1;
@@ -197,10 +177,6 @@ class cgqc_box_mk1_arsenal : B_supplyCrate_F
     editorPreview = "\A3\EditorPreviews_F_Orange\Data\CfgVehicles\C_IDAP_supplyCrate_F.jpg";
     ace_cargo_canLoad = 0;  // Enables the object to be loaded (1-yes, 0-no)
     ace_cargo_noRename = 1;
-    class EventHandlers
-    {
-       // init = "_this execVM '\CGQC_2022\loadouts\cgqc_box_mk1_plus_plus.sqf'";
-    };
     class TransportMagazines{};
     class TransportWeapons{};
     class TransportItems{};
@@ -1947,10 +1923,6 @@ class cgqc_box_mk2_parachute : Box_NATO_Equip_F
             count = 30;
         };
     };
-    class EventHandlers
-    {
-        init = "[_this, 'para'] call CGQC_fnc_loadMk3Menu";
-    };
 };
 // Diving stuff
 class cgqc_box_mk2_diving : Box_NATO_Equip_F
@@ -1996,9 +1968,5 @@ class cgqc_box_mk2_diving : Box_NATO_Equip_F
             count = 30;
             name = "cgqc_goggles_mk1_diver";
         };
-    };
-    class EventHandlers
-    {
-        init = "[_this, 'dive'] call CGQC_fnc_loadMk3Menu";
     };
 };

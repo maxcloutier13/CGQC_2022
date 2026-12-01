@@ -20,9 +20,6 @@ class cgqc_soldat_moderne : CGQC_Soldat_Base
 	respawnLinkedItems[] = {"ItemMap", "ItemCompass", "ItemWatch", "ItemGPS", "cgqc_item_rangefinder", "cgqc_cap_green", "cgqc_vest_mk1_belt", "None"};
 	backpack = "cgqc_pack_mk1_magic";
 	editorPreview = "\CGQC_2022\pics\cgqc_soldat_moderne.jpg";
-	class EventHandlers {
-        //init = "[] spawn CGQC_fnc_initTraining";
-    };
 
 };
 class cgqc_officer_1_moderne : cgqc_soldat_moderne

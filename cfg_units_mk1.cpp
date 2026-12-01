@@ -111,7 +111,7 @@ class CGQC_units_mk1_0_TeamLeader_noGL : cgqc_soldat_moderne
     displayName = "TeamLeader (mk18 no GL)";
     uniformClass = "cgqc_uniform_mk1";
     weapons[] = {"cgqc_gun_mk1_rifleman_mk18", "cgqc_gun_glock19_wood", "Laserdesignator_01_khk_F", "Put", "Throw"};
-    respawnWeapons[] = {"cgqc_gun_mk1_mk18_gl", "cgqc_gun_glock19_wood", "Laserdesignator_01_khk_F", "Put", "Throw"};
+    respawnWeapons[] = {"cgqc_gun_mk1_rifleman_mk18", "cgqc_gun_glock19_wood", "Laserdesignator_01_khk_F", "Put", "Throw"};
     items[] = {};
     respawnItems[] = {};
     magazines[] = {};
@@ -172,7 +172,7 @@ class CGQC_units_mk1_1_Rifleman_full : cgqc_soldat_moderne
     displayName = "Rifleman (Rifle - M16a4)";
     uniformClass = "cgqc_uniform_mk1";
     weapons[] = {"rhs_weap_m16a4_imod_grip2", "rhs_weap_m72a7", "cgqc_gun_glock19_wood", "cgqc_item_rangefinder", "Put", "Throw"};
-    respawnWeapons[] = {"cgqc_gun_mk1_rifleman_m4a1", "rhs_weap_m72a7", "cgqc_gun_glock19_wood", "cgqc_item_rangefinder", "Put", "Throw"};
+    respawnWeapons[] = {"rhs_weap_m16a4_imod_grip2", "rhs_weap_m72a7", "cgqc_gun_glock19_wood", "cgqc_item_rangefinder", "Put", "Throw"};
     items[] = {};
     respawnItems[] = {};
     magazines[] = {};
@@ -459,7 +459,7 @@ class CGQC_units_mk1_0_Drone_operator : cgqc_soldat_moderne
     displayName = "Drone Operator";
     uniformClass = "cgqc_uniform_mk1";
     weapons[] = {"cgqc_gun_mk1_hq_m4a1", "cgqc_gun_glock19_wood", "Laserdesignator_01_khk_F", "Put", "Throw"};
-    respawnWeapons[] = {"cgqc_gun_mk1_TL_m4a1", "cgqc_gun_glock19_wood", "Laserdesignator_01_khk_F", "Put", "Throw"};
+    respawnWeapons[] = {"cgqc_gun_mk1_hq_m4a1", "cgqc_gun_glock19_wood", "Laserdesignator_01_khk_F", "Put", "Throw"};
     items[] = {};
     respawnItems[] = {};
     magazines[] = {};
@@ -539,7 +539,7 @@ class CGQC_units_mk1_2_Spotter : cgqc_soldat_moderne
     displayName = "Spotter";
     uniformClass = "cgqc_uniform_mk1";
     weapons[] = {"cgqc_gun_mk1_mk12", "cgqc_gun_glock19_wood", "ACE_Vector", "Put", "Throw"};
-    respawnWeapons[] = {"cgqc_gun_mk1_m200", "cgqc_gun_glock19_wood", "ACE_Vector", "Put", "Throw"};
+    respawnWeapons[] = {"cgqc_gun_mk1_mk12", "cgqc_gun_glock19_wood", "ACE_Vector", "Put", "Throw"};
     items[] = {};
     respawnItems[] = {};
     magazines[] = {};
@@ -560,7 +560,7 @@ class CGQC_units_mk1_2_mortar_portable : cgqc_soldat_moderne
     displayName = "Mortar - OneMan 60mm";
     uniformClass = "cgqc_uniform_mk1";
     weapons[] = {"cgqc_gun_mk1_mk12", "cgqc_gun_glock19_wood", "ACE_Vector", "Put", "Throw"};
-    respawnWeapons[] = {"cgqc_gun_mk1_m200", "cgqc_gun_glock19_wood", "ACE_Vector", "Put", "Throw"};
+    respawnWeapons[] = {"cgqc_gun_mk1_mk12", "cgqc_gun_glock19_wood", "ACE_Vector", "Put", "Throw"};
     items[] = {};
     respawnItems[] = {};
     magazines[] = {};
@@ -581,7 +581,7 @@ class CGQC_units_mk1_2_mk6_tube : cgqc_soldat_moderne
     displayName = "Mortar - Mk6 tube";
     uniformClass = "cgqc_uniform_mk1";
     weapons[] = {"cgqc_gun_mk1_mk12", "cgqc_gun_glock19_wood", "ACE_Vector", "Put", "Throw"};
-    respawnWeapons[] = {"cgqc_gun_mk1_m200", "cgqc_gun_glock19_wood", "ACE_Vector", "Put", "Throw"};
+    respawnWeapons[] = {"cgqc_gun_mk1_mk12", "cgqc_gun_glock19_wood", "ACE_Vector", "Put", "Throw"};
     items[] = {};
     respawnItems[] = {};
     magazines[] = {};
@@ -602,7 +602,7 @@ class CGQC_units_mk1_2_mk6_plate : cgqc_soldat_moderne
     displayName = "Mortar - Mk6 Plate";
     uniformClass = "cgqc_uniform_mk1";
     weapons[] = {"cgqc_gun_mk1_mk12", "cgqc_gun_glock19_wood", "ACE_Vector", "Put", "Throw"};
-    respawnWeapons[] = {"cgqc_gun_mk1_m200", "cgqc_gun_glock19_wood", "ACE_Vector", "Put", "Throw"};
+    respawnWeapons[] = {"cgqc_gun_mk1_mk12", "cgqc_gun_glock19_wood", "ACE_Vector", "Put", "Throw"};
     items[] = {};
     respawnItems[] = {};
     magazines[] = {};

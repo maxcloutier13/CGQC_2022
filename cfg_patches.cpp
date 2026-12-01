@@ -209,7 +209,6 @@ class CfgPatches
 			"cgqc_vest_mk1_white_rf",
 			"cgqc_vest_mk1_white_ar",
 			"cgqc_vest_mk1_driver",
-			"cgqc_vest_mk1_driver",
 			"cgqc_vest_mk1_diver",
 			"cgqc_vest_kidnapping",
 			"cgqc_gun_glock19_wood",

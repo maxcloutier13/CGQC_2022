@@ -191,10 +191,7 @@ class B_T_Boat_Transport_01_F;
 
 // Helicopters definitions
 //#include "vehicles\cfg_littlebird.cpp"
-#include "vehicles\cfg_huey.cpp"
-#include "vehicles\cfg_blackhawk.cpp"
-#include "vehicles\cfg_chinook.cpp"
-#include "vehicles\cfg_apache.cpp"
+#include "vehicles\cfg_helis.cpp"
 // Planes
 class cgqc_plane_a10 : B_Plane_CAS_01_dynamicLoadout_F
 {

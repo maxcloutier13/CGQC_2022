@@ -16,6 +16,8 @@ class CfgPatches
 			"CGQC",
 			"A3_Data_F_Decade_Loadorder", // all vanilla + DLC content
 			"rhsusf_main",
+			"rhsusf_c_weapons", // optics changes (cfg_optics_mod)
+			"RHS_US_A2_AirImport", // UH-60M, CH-47F, AH-64D (cfg_helis)
 			"rhsgref_main_loadorder",
 			"Tier1_Weapons_cfg",
 			"mas_can_lite_common",

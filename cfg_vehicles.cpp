@@ -150,9 +150,6 @@ class Heli_Attack_01_base_F : Helicopter_Base_F
 class UAV_01_base_F : Helicopter_Base_F // Darter
 {
     fuelCapacity = 400;
-    class Turrets{
-        class MainTurret;
-    };
 };
 class UAV_06_base_F : Helicopter_Base_F // Pelican
 {

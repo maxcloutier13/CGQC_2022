@@ -44,6 +44,7 @@ class CfgPatches
 			"CGQC_units_mk1_0_TeamLeader_CQB_pack",
 			"CGQC_units_mk1_1_Rifleman_Carbine_pack",
 			"CGQC_units_mk1_1_Rifleman_CQB_pack",
+			"CGQC_units_mk1_1_Grenadier_pack",
 			"CGQC_units_mk1_1_Medic_pack",
 			"CGQC_units_mk1_1_Engineer_pack",
 			"CGQC_units_mk1_2_LMG_pack",

@@ -191,15 +191,15 @@ class CGQC_units_mk1_1_Rifleman_grenadier : cgqc_soldat_moderne
     scopeCurator = 2;
     displayName = "Grenadier";
     uniformClass = "cgqc_uniform_mk1";
-    weapons[] = {"cgqc_gun_mk1_rifleman_m4a1", "rhs_weap_m72a7", "cgqc_gun_glock19_wood", "cgqc_item_rangefinder", "Put", "Throw"};
-    respawnWeapons[] = {"cgqc_gun_mk1_rifleman_m4a1", "rhs_weap_m72a7", "cgqc_gun_glock19_wood", "cgqc_item_rangefinder", "Put", "Throw"};
+    weapons[] = {"cgqc_gun_mk1_TL_m4a1", "rhs_weap_m72a7", "cgqc_gun_glock19_wood", "cgqc_item_rangefinder", "Put", "Throw"};
+    respawnWeapons[] = {"cgqc_gun_mk1_TL_m4a1", "rhs_weap_m72a7", "cgqc_gun_glock19_wood", "cgqc_item_rangefinder", "Put", "Throw"};
     items[] = {};
     respawnItems[] = {};
     magazines[] = {};
     respawnMagazines[] = {};
     linkedItems[] = {"ItemMap", "ItemCompass", "ItemWatch", "ItemGPS", "JAS_GPNVG18_blk", "cgqc_item_rangefinder", "cgqc_helmet_mk1", "cgqc_vest_mk1_tan_lr", "G_mas_can_balaM_T"};
     respawnLinkedItems[] = {"ItemMap", "ItemCompass", "ItemWatch", "ItemGPS", "JAS_GPNVG18_blk", "cgqc_item_rangefinder", "cgqc_helmet_mk1", "cgqc_vest_mk1_tan_lr", "G_mas_can_balaM_T"};
-    backpack = "CGQC_units_mk1_1_Rifleman_Carbine_pack";
+    backpack = "CGQC_units_mk1_1_Grenadier_pack";
     editorPreview = "\CGQC_2022\pics\CGQC_units_mk1_1_Rifleman_Carbine.jpg";
 };
 // Junior specialists

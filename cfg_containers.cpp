@@ -1010,6 +1010,33 @@ class CGQC_units_mk1_1_Rifleman_Carbine_pack : cgqc_pack_mk1_kitbag
     {
     };
 };
+// Grenadier: rifleman kit + the team leaders' 40mm load
+class CGQC_units_mk1_1_Grenadier_pack : CGQC_units_mk1_1_Rifleman_Carbine_pack
+{
+    class TransportMagazines : TransportMagazines
+    {
+        class _xx_1Rnd_HE_Grenade_shell
+        {
+            count = 10;
+            magazine = "1Rnd_HE_Grenade_shell";
+        };
+        class _xx_UGL_FlareRed_F
+        {
+            count = 3;
+            magazine = "UGL_FlareRed_F";
+        };
+        class _xx_1Rnd_SmokeBlue_Grenade_shell
+        {
+            count = 3;
+            magazine = "1Rnd_SmokeBlue_Grenade_shell";
+        };
+        class _xx_1Rnd_Smoke_Grenade_shell
+        {
+            count = 3;
+            magazine = "1Rnd_Smoke_Grenade_shell";
+        };
+    };
+};
 class CGQC_units_mk1_1_Rifleman_CQB_pack : cgqc_pack_mk1_kitbag
 {
     scope = 1;

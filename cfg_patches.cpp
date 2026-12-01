@@ -1,3 +1,4 @@
+#include "script_version.hpp"
 class CfgPatches
 {
 	class CGQC_2022
@@ -5,6 +6,7 @@ class CfgPatches
 		// Meta information for editor
 		name = "CGQC 2022";
 		author = "silent1";
+		versionStr = CGQC_QUOTE(CGQC_VERSION_STR); // from script_version.hpp
 		url = "Insert Github";
 		// Minimum compatible version. When the game's version is lower, pop-up warning will appear when launching the game. Note: was disabled on purpose some time late into Arma 2: OA.
 		requiredVersion = 1.60;

@@ -10,6 +10,8 @@ class B_RadioBag_01_tropic_F;
 class B_RadioBag_01_eaf_F;
 class B_RadioBag_01_wdl_F;
 class B_RadioBag_01_oucamo_F;
+class B_RadioBag_01_hex_F;
+class B_RadioBag_01_mtp_F;
 class B_Parachute;
 class NATO_Box_Base;
 class Box_NATO_Equip_F;
@@ -321,7 +323,7 @@ class cgqc_pack_mk1_Radiobag: B_RadioBag_01_eaf_F // Base
     mass = 50;
     displayName = "CGQC Radiobag Vert";
 };
-class cgqc_pack_mk1_radiobag_desert : B_RadioBag_01_eaf_F // Desert
+class cgqc_pack_mk1_radiobag_desert : B_RadioBag_01_hex_F // Desert
 {
     scope = 2;
     author = "silent1";
@@ -330,7 +332,7 @@ class cgqc_pack_mk1_radiobag_desert : B_RadioBag_01_eaf_F // Desert
     mass = 50;
     displayName = "CGQC Radiobag Desert";
 };
-class cgqc_pack_mk1_radiobag_mcam : B_RadioBag_01_wdl_F // Multicam
+class cgqc_pack_mk1_radiobag_mcam : B_RadioBag_01_mtp_F // Multicam
 {
     scope = 2;
     author = "silent1";

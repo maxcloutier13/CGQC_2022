@@ -210,7 +210,7 @@ class cgqc_plane_c130 : RHS_C130J
     crew = "CGQC_units_mk2_Pilot_Jet_ai";
     typicalCargo[] = {"CGQC_units_mk1_4_Pilot_jet","CGQC_units_mk1_4_Pilot_jet"};
     model = "\rhsusf\addons\rhsusf_a2port_air\C130J\c130j.p3d";
-    #include "\cgqc_2022\vehicles\cgqc_heli_heavy.sqf"
+    #include "\cgqc_2022\vehicles\cgqc_heli_heavy.hpp"
     hiddenSelections[] = {"camo1","camo2"};
     hiddenSelectionsTextures[] = {
         "\cgqc_2022\vehicles\cgqc_plane_c130_body.paa",

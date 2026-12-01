@@ -26,9 +26,9 @@ class cgqc_helmet_mk1 : H_mas_can_opscorn
     ace_hearing_protection = 0.75;
 	ace_hearing_lowerVolume = 0;
     // Grad helmet compatibility
-    grad_slingHelmet_allow = true;
+    grad_slingHelmet_allow = 1;
     // Ctab camera compat
-    CTAB_Camera = true;
+    CTAB_Camera = 1;
 };
 class cgqc_helmet_mk1_black : cgqc_helmet_mk1
 {
@@ -93,9 +93,9 @@ class cgqc_helmet_mk1_f_gray : H_mas_can_opscore
     ace_hearing_protection = 0.75;
 	ace_hearing_lowerVolume = 0;
     // Grad helmet compatibility
-    grad_slingHelmet_allow = true;
+    grad_slingHelmet_allow = 1;
     // Ctab camera compat
-    CTAB_Camera = true;
+    CTAB_Camera = 1;
 };
 class cgqc_helmet_mk1_f_black : cgqc_helmet_mk1_f_gray
 {
@@ -236,7 +236,7 @@ class cgqc_helmet_mk1_tank : rhsusf_cvc_green_ess
     author = "silent1";
     _generalMacro = "cgqc_helmet_mk1_tank";
     displayName = "CGQC Casque Tank mk1";
-    grad_slingHelmet_allow = true;
+    grad_slingHelmet_allow = 1;
 };
 
 // Tank helmets ---------------------------------------------------------------------------------------
@@ -246,7 +246,7 @@ class cgqc_helmet_mk1_tank_turcotte : cgqc_helmet_mk1_tank
     author = "silent1";
     _generalMacro = "cgqc_helmet_mk1_tank_turcotte";
     displayName = "CGQC Casque Tank Turcotte";
-    grad_slingHelmet_allow = true;
+    grad_slingHelmet_allow = 1;
     hiddenSelectionsTextures[] = {
         "\cgqc_2022\helmets\cgqc_helmet_tank_turcotte.paa",
         "\rhsusf\addons\rhsusf_infantry\gear\head\data\crew_equip_co.paa"};
@@ -256,7 +256,7 @@ class cgqc_helmet_mk1_tank_audi : cgqc_helmet_mk1_tank
     author = "silent1";
     _generalMacro = "cgqc_helmet_mk1_tank_audi";
     displayName = "CGQC Casque Tank Audi";
-    grad_slingHelmet_allow = true;
+    grad_slingHelmet_allow = 1;
     hiddenSelectionsTextures[] = {
         "\cgqc_2022\helmets\cgqc_helmet_tank_audi.paa",
         "\rhsusf\addons\rhsusf_infantry\gear\head\data\crew_equip_co.paa"};
@@ -266,7 +266,7 @@ class cgqc_helmet_mk1_tank_tremblay : cgqc_helmet_mk1_tank
     author = "silent1";
     _generalMacro = "cgqc_helmet_mk1_tank_tremblay";
     displayName = "CGQC Casque Tank Tremblay";
-    grad_slingHelmet_allow = true;
+    grad_slingHelmet_allow = 1;
     hiddenSelectionsTextures[] = {
         "\cgqc_2022\helmets\cgqc_helmet_tank_tremblay.paa",
         "\rhsusf\addons\rhsusf_infantry\gear\head\data\crew_equip_co.paa"};
@@ -276,7 +276,7 @@ class cgqc_helmet_mk1_tank_comeau : cgqc_helmet_mk1_tank
     author = "silent1";
     _generalMacro = "cgqc_helmet_mk1_tank_comeau";
     displayName = "CGQC Casque Tank Comeau";
-    grad_slingHelmet_allow = true;
+    grad_slingHelmet_allow = 1;
     hiddenSelectionsTextures[] = {
         "\cgqc_2022\helmets\cgqc_helmet_tank_comeau.paa",
         "\rhsusf\addons\rhsusf_infantry\gear\head\data\crew_equip_co.paa"};
@@ -286,7 +286,7 @@ class cgqc_helmet_mk1_tank_genest : cgqc_helmet_mk1_tank
     author = "silent1";
     _generalMacro = "cgqc_helmet_mk1_tank_genest";
     displayName = "CGQC Casque Tank Genest";
-    grad_slingHelmet_allow = true;
+    grad_slingHelmet_allow = 1;
     hiddenSelectionsTextures[] = {
         "\cgqc_2022\helmets\cgqc_helmet_tank_genest.paa",
         "\rhsusf\addons\rhsusf_infantry\gear\head\data\crew_equip_co.paa"};
@@ -296,7 +296,7 @@ class cgqc_helmet_mk1_tank_frechette : cgqc_helmet_mk1_tank
     author = "silent1";
     _generalMacro = "cgqc_helmet_mk1_tank_frechette";
     displayName = "CGQC Casque Tank Frechette";
-    grad_slingHelmet_allow = true;
+    grad_slingHelmet_allow = 1;
     hiddenSelectionsTextures[] = {
         "\cgqc_2022\helmets\cgqc_helmet_tank_frechette.paa",
         "\rhsusf\addons\rhsusf_infantry\gear\head\data\crew_equip_co.paa"};
@@ -306,7 +306,7 @@ class cgqc_helmet_mk1_tank_laforest : cgqc_helmet_mk1_tank
     author = "silent1";
     _generalMacro = "cgqc_helmet_mk1_tank_laforest";
     displayName = "CGQC Casque Tank Laforest";
-    grad_slingHelmet_allow = true;
+    grad_slingHelmet_allow = 1;
     hiddenSelectionsTextures[] = {
         "\cgqc_2022\helmets\cgqc_helmet_tank_laforest.paa",
         "\rhsusf\addons\rhsusf_infantry\gear\head\data\crew_equip_co.paa"};
@@ -316,7 +316,7 @@ class cgqc_helmet_mk1_tank_fortin : cgqc_helmet_mk1_tank
     author = "silent1";
     _generalMacro = "cgqc_helmet_mk1_tank_fortin";
     displayName = "CGQC Casque Tank Fortin";
-    grad_slingHelmet_allow = true;
+    grad_slingHelmet_allow = 1;
     hiddenSelectionsTextures[] = {
         "\cgqc_2022\helmets\cgqc_helmet_tank_fortin.paa",
         "\rhsusf\addons\rhsusf_infantry\gear\head\data\crew_equip_co.paa"};
@@ -326,7 +326,7 @@ class cgqc_helmet_mk1_tank_pinard : cgqc_helmet_mk1_tank
     author = "silent1";
     _generalMacro = "cgqc_helmet_mk1_tank_pinard";
     displayName = "CGQC Casque Tank Pinard";
-    grad_slingHelmet_allow = true;
+    grad_slingHelmet_allow = 1;
     hiddenSelectionsTextures[] = {
         "\cgqc_2022\helmets\cgqc_helmet_tank_pinard.paa",
         "\rhsusf\addons\rhsusf_infantry\gear\head\data\crew_equip_co.paa"};
@@ -338,7 +338,7 @@ class cgqc_helmet_mk1_tank_gaudreault : cgqc_helmet_mk1_tank
     author = "silent1";
     _generalMacro = "cgqc_helmet_mk1_tank_gaudreault";
     displayName = "CGQC Casque Tank Gaudreault";
-    grad_slingHelmet_allow = true;
+    grad_slingHelmet_allow = 1;
     hiddenSelectionsTextures[] = {
         "\cgqc_2022\helmets\cgqc_helmet_tank_gaudreault.paa",
         "\rhsusf\addons\rhsusf_infantry\gear\head\data\crew_equip_co.paa"};
@@ -348,7 +348,7 @@ class cgqc_helmet_mk1_tank_cloutier : cgqc_helmet_mk1_tank
     author = "silent1";
     _generalMacro = "cgqc_helmet_mk1_tank_cloutier";
     displayName = "CGQC Casque Tank Cloutier";
-    grad_slingHelmet_allow = true;
+    grad_slingHelmet_allow = 1;
     hiddenSelectionsTextures[] = {
         "\cgqc_2022\helmets\cgqc_helmet_tank_cloutier.paa",
         "\rhsusf\addons\rhsusf_infantry\gear\head\data\crew_equip_co.paa"};

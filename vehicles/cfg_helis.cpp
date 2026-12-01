@@ -149,7 +149,7 @@ class cgqc_heli_uh60m : RHS_UH60M
             };
         };
     };
-    #include "cgqc_heli_medium.sqf"
+    #include "cgqc_heli_medium.hpp"
 };
 
 // --- UH-1H Huey ---------------------------------------------------------------------------------------
@@ -202,7 +202,7 @@ class cgqc_heli_uh1 : rhs_uh1h_hidf
             };
         };
     };
-    #include "cgqc_heli_medium.sqf"
+    #include "cgqc_heli_medium.hpp"
 };
 
 // --- CH-47F Chinook -----------------------------------------------------------------------------------
@@ -233,7 +233,7 @@ class cgqc_heli_ch47_10 : RHS_CH_47F_10
             volume = "(camPos*10*(0 max (rotorThrust-0.95)))/2";
         };
     };
-    #include "cgqc_heli_heavy.sqf"
+    #include "cgqc_heli_heavy.hpp"
 };
 
 // --- AH-64D Apache ------------------------------------------------------------------------------------

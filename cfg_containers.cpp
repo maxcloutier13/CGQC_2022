@@ -199,7 +199,7 @@ class cgqc_box_mk1_mortar : Box_NATO_WpsSpecial_F
         "\CGQC_2022\containers\cgqc_box_mortar_label.paa",
         "\CGQC\containers\cgqc_box_mk1_ammobox.paa"
     };
-    #include "loadouts\cgqc_box_mortar.sqf"
+    #include "loadouts\cgqc_box_mortar.hpp"
 };
 class cgqc_box_mk1_mortar_mk6 : Box_NATO_WpsSpecial_F
 {
@@ -213,7 +213,7 @@ class cgqc_box_mk1_mortar_mk6 : Box_NATO_WpsSpecial_F
         "\CGQC_2022\containers\cgqc_box_mortar_label.paa",
         "\CGQC\containers\cgqc_box_mk1_ammobox.paa"
     };
-    #include "loadouts\cgqc_box_mortar_mk6.sqf"
+    #include "loadouts\cgqc_box_mortar_mk6.hpp"
 };
 // Assault packs --------------------------------------------------------------------------------------
 class cgqc_pack_mk1_assault : B_AssaultPack_rgr // Base
@@ -314,7 +314,7 @@ class cgqc_pack_mk1_kitbag_white : B_Kitbag_rgr // Winter
     hiddenSelectionsTextures[] = {"\cgqc_2022\containers\cgqc_kitbag_white.paa"};
 };
 // Radio Backpacks --------------------------------------------------------------------------------------
-class cgqc_pack_mk1_Radiobag: B_RadioBag_01_eaf_F // Base
+class cgqc_pack_mk1_radiobag: B_RadioBag_01_eaf_F // Base
 {
     scope = 2;
     author = "silent1";
